@@ -1,6 +1,6 @@
 # 🚀 I Am Astronut — Space Mission Design Game
 
-Live link:space-mission2026.netlify.app
+Live link:https://space-mission2026.netlify.app
 
 An interactive, web-based aerospace engineering and planetary exploration simulation built with real-time orbital physics, verified NASA telemetry, and photorealistic 3D WebGL terrain visualization.
 
